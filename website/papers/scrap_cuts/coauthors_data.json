@@ -1,0 +1,44 @@
+[
+    {
+        "name": "Yinfei Qian",
+        "affiliation": "The University of Tokyo, Japan",
+        "website": "https://271806.github.io/",
+        "orcid": "0009-0006-5551-5943"
+    },
+    {
+        "name": "Quentin Becker",
+        "affiliation": "The University of Tokyo, Japan",
+        "website": "https://qbecky.github.io/",
+        "orcid": "0000-0003-0952-7063"
+    },
+    {
+        "name": "I-Chao Shen",
+        "affiliation": "The University of Tokyo, Japan",
+        "website": "https://jdily.github.io/",
+        "orcid": "0000-0003-4201-3793"
+    },
+    {
+        "name": "Masahiro Kono",
+        "affiliation": "The University of Tokyo, Japan",
+        "website": "https://marc2825.github.io/",
+        "orcid": "0009-0002-3432-8541"
+    },
+    {
+        "name": "Hennes Rave",
+        "affiliation": "University of Münster, Germany",
+        "website": "https://www.uni-muenster.de/VISIX/rave.shtml",
+        "orcid": "0000-0001-8662-3767"
+    },
+    {
+        "name": "Maria Larsson",
+        "affiliation": "The University of Tokyo, Japan",
+        "website": "https://www.ma-la.com/",
+        "orcid": "0000-0002-4375-473X"
+    },
+    {
+        "name": "Takeo Igarashi",
+        "affiliation": "The University of Tokyo, Japan",
+        "website": "https://www-ui.is.s.u-tokyo.ac.jp/~takeo/",
+        "orcid": "0000-0002-5495-6441"
+    }
+]
