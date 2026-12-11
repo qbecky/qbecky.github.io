@@ -1,4 +1,14 @@
 [
+  {"title": "ScrapCuts: Fabric Scrap Recomposition with Differentiable Cutline Optimization",
+    "authors": ["Yinfei Qian", "<b>Quentin Becker</b>", "I-Chao Shen", "Masahiro Kono", "Hennes Rave", "Maria Larsson", "Takeo Igarashi"],
+    "conference": "ACM Symposium on Computational Fabrication (SCF)",
+    "year": 2026,
+    "image": "papers/scrap_cuts/representative_scrap_cuts.jpg",
+    "teaser_image": "../papers/scrap_cuts/teaser.jpg",
+    "teaser_caption": "papers/scrap_cuts/teaser_caption.txt",
+    "project_name": "scrap_cuts",
+    "links": {  "Project Page": "paper_pages/scrap_cuts.html","PDF": "papers/scrap_cuts/scrap_cuts_paper.pdf"} 
+  },
   {"title": "CNets: An Interactive Design Framework for Cone-Nets",
     "authors": ["Klara Mundilova", "Michele Vidulis", "<b>Quentin Becker</b>", "Florin Isvoranu", "Mark Pauly"],
     "conference": "Advances in Architectural Geometry (AAG)",
